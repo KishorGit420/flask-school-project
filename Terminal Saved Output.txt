@@ -1,0 +1,69 @@
+Last login: Wed Dec 17 23:18:25 on ttys000
+kishorsapkota@Mac ~ % cd ~/Desktop/flask_project
+
+kishorsapkota@Mac flask_project % mkdir ~/Desktop/flask_project
+cd ~/Desktop/flask_project
+
+mkdir: /Users/kishorsapkota/Desktop/flask_project: File exists
+kishorsapkota@Mac flask_project % touch app.py
+
+kishorsapkota@Mac flask_project % open app.py
+
+kishorsapkota@Mac flask_project % open app.py
+
+kishorsapkota@Mac flask_project % 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
